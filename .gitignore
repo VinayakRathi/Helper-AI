@@ -1,0 +1,66 @@
+# ============================================================
+# HelpMate AI — .gitignore
+# ============================================================
+
+# ── Java / Maven ──────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**
+!**/src/test/**
+
+# ── Spring Boot ───────────────────────────────────────────
+worknear-backend/src/main/resources/application-prod.properties
+worknear-backend/src/main/resources/application-secrets.properties
+
+# ── Node / React / Vite ───────────────────────────────────
+node_modules/
+worknear-frontend/dist/
+worknear-frontend/.vite/
+.npm/
+
+# ── Uploads (user files — never commit) ──────────────────
+uploads/
+worknear-backend/uploads/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+!**/src/main/resources/static/**
+
+# ── IDEs ──────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/settings.json
+.eclipse/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+logs/
+spring.log
+
+# ── Environment / Secrets ─────────────────────────────────
+.env
+.env.*
+!.env.example
+secrets/
+
+# ── Python (worknear-ai) ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ── Misc ──────────────────────────────────────────────────
+test.txt
+*.tmp
+*.bak

@@ -1,0 +1,4 @@
+-- Migration V1 — Initial schema
+-- This file mirrors schema.sql for Flyway/Liquibase compatibility.
+-- Run via: flyway migrate  OR  liquibase update
+-- See database/schema.sql for the canonical full DDL.

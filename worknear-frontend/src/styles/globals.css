@@ -1,0 +1,28 @@
+/**
+ * HelpMate AI — Global CSS overrides (non-MUI, non-Tailwind baseline)
+ * Imported once in main.jsx alongside index.css
+ */
+
+/* ── Smooth scroll ── */
+html { scroll-behavior: smooth; }
+
+/* ── Custom scrollbar (Webkit) ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(37,99,235,.35); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(37,99,235,.55); }
+
+/* ── Focus ring ── */
+:focus-visible { outline: 2px solid #2563EB; outline-offset: 3px; border-radius: 4px; }
+
+/* ── Selection ── */
+::selection { background: rgba(37,99,235,.18); color: inherit; }
+
+/* ── Prevent layout shift from scrollbar ── */
+html { overflow-y: scroll; }
+
+/* ── Transition for theme switching ── */
+body { transition: background-color 0.25s ease, color 0.25s ease; }
+
+/* ── Remove tap highlight on mobile ── */
+* { -webkit-tap-highlight-color: transparent; }
