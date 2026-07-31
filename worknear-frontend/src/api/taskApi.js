@@ -1,3 +1,4 @@
+import axios from 'axios';
 import api from './axiosConfig';
 
 export const taskApi = {
@@ -6,5 +7,5 @@ export const taskApi = {
   getTaskById: (id) => api.get(`/tasks/${id}`),
   updateTaskStatus: (id, status) => api.put(`/tasks/${id}/status`, { status }),
   aiAnalyze: (id) => api.post(`/tasks/${id}/ai-analyze`),
-  estimatePrice: (data) => axios.post('http://localhost:8001/ai/estimate-price', data),
+  estimatePrice: (data) => axios.post(`${import.meta.env.VITE_AI_URL}/ai/estimate-price`, data),
 };
